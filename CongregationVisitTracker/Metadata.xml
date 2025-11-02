@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SampleMetadata>
+	<ID>CongregationVisitTracker</ID>
+	<IsFullApplication>false</IsFullApplication>
+	<Level>Intermediate</Level>
+	<Tags>Data, Database, SQLite, Cross-Platform, Church Management</Tags>
+	<SupportedPlatforms>iOS, Android, Windows</SupportedPlatforms>
+	<Gallery>false</Gallery>
+	<Brief>A mobile application for tracking congregation family visits by Elders and Deacons.</Brief>
+</SampleMetadata>
